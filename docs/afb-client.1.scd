@@ -12,7 +12,7 @@ afb-client - Simple client for connecting with *afb-binder*.
 
 # DESCRIPTION
 
-The program *afb-client* is usefull for communicating with
+The program *afb-client* is useful for communicating with
 APIs offered by an instance *afb-binder* process.
 The current version is able to communicate on WS/HTTP, WSS/HTTPS
 or WSAPI interfaces exposed by *afb-binder*.
@@ -21,11 +21,8 @@ or WSAPI interfaces exposed by *afb-binder*.
 
 Without the option *-d* (or *--direct*), *afb-client* connects
 to a WS/HTTP interface named after _SOCKSPEC_.
-Generally when HTPP URI of the binder is *http://host:port*,
+Generally when HTTP URI of the binder is *http://host:port*,
 the WS/HTTP _SOCKSPEC_ is *http://host:port/api*.
-
-When connecting to this interface, the 
-
 
 ## Connection to WSAPI interface
 
@@ -38,40 +35,40 @@ Example of such _SOCKSPEC_ are:
 - tcp:host:port
 
 The name *direct* means that the API is directly accessed and
-then the API name must not be set but is implicit.
+thus the API name must not be set as it is implicit.
 
 # OPTIONS
 
 *-b, --break*
-	Break connection just after the last event/call has been emitted.
+	Breaks connection just after the last event/call has been emitted.
 	This option can be used for stressing the binder or when answer
-	is irrevelant.
+	is irrelevant.
 
 *-d, --direct*
 	Direct API connection to WSAPI interface.
 
 *-e, --echo*
-	Echo inputs. Use this in batch for interleaving inputs
+	Echoes inputs. Use this in batch for interleaving inputs
 	and outputs.
 
 *-h, --help*
-	Display this help and exits.
+	Displays this help and exits.
 
 *-H, --human*
-	Display human readable JSON, spreading components on different lines.
+	Displays human readable JSON, spreading components on different lines.
 	This is the opposite of option *--raw*.
 
 *-k, --keep-running*
-	Keep running until disconnect, even if input closed.
+	Keeps running until disconnect, even if input is closed.
 
 *-p, --pipe COUNT*
-	Allow to pipe COUNT requests without waiting for answers.
+	Allows piping COUNT requests without waiting for answers.
 	That means that a maximum of COUNT requests are pending
 	without reply.
 
 *-q, --quiet*
-	Dont show informative lines beginning with *ON-*.
-	Usefule for piping output to programs.
+	Doesn't show informative lines beginning with *ON-*.
+	Useful for piping output to programs.
 
 *-r, --raw*
 	Raw output (default). This prints one line per reply or event
@@ -79,22 +76,22 @@ then the API name must not be set but is implicit.
 	This is the opposite of option *--human*.
 
 *-s, --sync*
-	Wait for the answer before sending the next query (like -p 1).
+	Waits for the answer before sending the next query (like -p 1).
 
 *-t, --token TOKEN*
 	The token to use.
 
 *-u, --uuid UUID*
-	The identifier of session to use. This allow to recover a previously
+	The identifier of session to use. This allows recovering a previously
 	opened session.
 
 *-v, --version*
-	Print the version and exits.
+	Prints the version and exits.
 
 *-w, --ws-maxlen VALUE*
-	Set the maximum length of websocket payloads to the given value.
+	Sets the maximum length of websocket payloads to the given value.
 	By default, the maximum length is 1000000 (one million) bytes.
-	This option can be used either to increase or decrese that limit.
+	This option can be used either to increase or decrease that limit.
 
 
 # Connection to the binder and SOCKSPEC
